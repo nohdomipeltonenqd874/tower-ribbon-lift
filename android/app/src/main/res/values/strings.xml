@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tower Ribbon Lift</string>
+
+    <string name="splash_title">TOWER RIBBON LIFT</string>
+    <string name="tagline">MATCH THE RIBBON &#183; RAISE THE FLAG</string>
+    <string name="loading">LOADING...</string>
+    <string name="logo_description">Tower emblem with a ribbon and a pennant</string>
+    <string name="flag_description">Friendly flag on top of the tower</string>
+
+    <string name="play">PLAY</string>
+    <string name="rules">RULES</string>
+    <string name="settings">SETTINGS</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="resume">RESUME</string>
+
+    <string name="empty_stats">YOUR FIRST TOWER IS WAITING</string>
+    <string name="stat_towers">TOWERS</string>
+    <string name="stat_best_run">BEST RUN</string>
+    <string name="stat_top_floor">TOP FLOOR</string>
+    <string name="stat_floors">FLOORS</string>
+    <string name="stat_calm_run">CALM RUN</string>
+    <string name="stat_sparkles">SPARKLES</string>
+
+    <string name="floor_counter">FLOOR %1$d OF %2$d</string>
+    <string name="hint_line">TAP A RIBBON TO LIFT ITS BLOCK</string>
+    <string name="sparkle_glyph">&#9733;</string>
+    <string name="sparkle_state">%1$d sparkle hints left</string>
+    <string name="tangle_state">%1$d of %2$d tangles used</string>
+    <string name="pause_description">Pause the tower</string>
+    <string name="pause_title">TAKE A BREAK</string>
+    <string name="pause_body">THE TOWER WILL WAIT FOR YOU</string>
+
+    <string name="symbol_star">STAR</string>
+    <string name="symbol_heart">HEART</string>
+    <string name="symbol_leaf">LEAF</string>
+    <string name="symbol_moon">MOON</string>
+    <string name="ribbon_description">%1$s ribbon handle</string>
+    <string name="handle_ready">Ready to pull</string>
+    <string name="handle_lifting">Lifting a block</string>
+    <string name="slot_target_state">Waiting for the %1$s block</string>
+    <string name="slot_filled_state">%1$s block in place</string>
+    <string name="slot_empty_state">Empty floor</string>
+
+    <string name="result_win">FLAG RAISED!</string>
+    <string name="result_tangled">RIBBONS TANGLED</string>
+    <string name="result_rested">THE TOWER RESTS</string>
+    <string name="result_win_note">EVERY FLOOR FOUND ITS BLOCK</string>
+    <string name="result_tangled_note">THE RIBBONS NEED A MOMENT</string>
+    <string name="result_rested_note">YOUR TOWER IS SAFE</string>
+    <string name="next_tower">NEXT TOWER: %1$d FLOORS</string>
+
+    <string name="rules_title">RULES</string>
+    <string name="rules_step_1_title">LOOK AT THE GLOWING FLOOR</string>
+    <string name="rules_step_1_body">IT SHOWS THE PICTURE YOU NEED</string>
+    <string name="rules_step_2_title">PULL THE RIBBON WITH THAT PICTURE</string>
+    <string name="rules_step_2_body">THE BLOCK RIDES UP AND CLICKS IN</string>
+    <string name="rules_step_3_title">FILL EVERY FLOOR</string>
+    <string name="rules_step_3_body">A FRIENDLY FLAG APPEARS ON TOP</string>
+    <string name="rules_note_sparkle">TAP THE GLOWING FLOOR TO SPEND A SPARKLE &#9733; THE RIGHT RIBBON WILL SHINE</string>
+    <string name="rules_note_tangle">THREE TANGLES END THE TOWER &#183; NOTHING IS TIMED</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_big_handles">BIG HANDLES</string>
+    <string name="settings_big_handles_note">TALLER RIBBON HANDLES</string>
+    <string name="settings_calm_motion">CALM MOTION</string>
+    <string name="settings_calm_motion_note">SHORTER, SOFTER ANIMATIONS</string>
+    <string name="settings_start_floors">STARTING FLOORS</string>
+    <string name="settings_close">CLOSE</string>
+    <string name="option_on">On</string>
+    <string name="option_off">Off</string>
+</resources>
